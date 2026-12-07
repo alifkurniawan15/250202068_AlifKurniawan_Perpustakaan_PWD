@@ -1,4 +1,8 @@
 <?php 
+
+session_start();
+
+require_once("auth.php");
  require_once("koneksi.php");
  $sql = "select id,no_anggota,nama_lengkap,email,no_hp,jenis_anggota,alamat from anggota order by id desc";
 
@@ -15,8 +19,9 @@
         <header>
             <h1>Perpustakaan</h1>
         </header>
+        <a href="logout.php">LogOut</a>
         <main>
-            <table>
+            <table border="1">
                 <tr>
                     <th>No</th>
                     <th>No anggota</th>
